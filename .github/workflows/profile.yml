@@ -18,26 +18,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  metrics:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          committer_message: 'chore(metrics): atualizar metrics.svg [skip ci]'
-          user: ${{ github.repository_owner }}
-          filename: metrics.svg
-          template: classic
-          base: header, activity, community, repositories, metadata
-          config_timezone: America/Sao_Paulo
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_habits: yes
-          plugin_habits_charts: yes
-
   assets:
-    needs: metrics
     runs-on: ubuntu-latest
     env:
       OWNER: ${{ github.repository_owner }}

@@ -6,7 +6,6 @@ OWNER="${OWNER:-paulo-sneto}"
 RAW="https://raw.githubusercontent.com/${OWNER}/${OWNER}"
 
 URLS=(
-  "${RAW}/main/metrics.svg"
   "${RAW}/output/streak-dark.svg"
   "${RAW}/output/streak-light.svg"
   "${RAW}/output/snake.svg"

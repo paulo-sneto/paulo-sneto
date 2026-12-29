@@ -35,12 +35,6 @@
   </picture>
 </p>
 
-### 📊 Métricas
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/paulo-sneto/paulo-sneto/main/metrics.svg" alt="Métricas do GitHub" />
-</p>
-
 ### Linguagens
 
 <p align="center">
