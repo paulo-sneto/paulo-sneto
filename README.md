@@ -41,6 +41,12 @@
   <img src="https://raw.githubusercontent.com/paulo-sneto/paulo-sneto/main/metrics.svg" alt="Métricas do GitHub" />
 </p>
 
+### Linguagens
+
+<p align="center">
+  <img alt="Linguagens nos meus commits" src="https://raw.githubusercontent.com/paulo-sneto/paulo-sneto/cards/languages.svg" />
+</p>
+
 ### 🐍 Contribuições
 
 <p align="center">
