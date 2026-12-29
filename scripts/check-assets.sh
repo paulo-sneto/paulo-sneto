@@ -11,6 +11,7 @@ URLS=(
   "${RAW}/output/streak-light.svg"
   "${RAW}/output/snake.svg"
   "${RAW}/output/snake-dark.svg"
+  "${RAW}/cards/languages.svg"
   "https://skillicons.dev/icons?i=php,laravel,mysql,postgresql,mongodb,js,nodejs,docker,git&theme=dark"
 )
 
@@ -18,7 +19,7 @@ ERROR_PATTERNS='No languages data|Something went wrong|rate limit|Could not fetc
 
 fail=0
 for url in "${URLS[@]}"; do
-  body="$(curl -fsSL --max-time 30 "$url")" || { echo "❌ HTTP falhou:      $url"; fail=1; continue; }
+  body="$(curl -fsSL --retry 3 --retry-delay 5 --max-time 30 "$url")" || { echo "❌ HTTP falhou:      $url"; fail=1; continue; }
 
   if ! grep -q '<svg' <<<"$body"; then
     echo "❌ Não é SVG:       $url"; fail=1; continue
